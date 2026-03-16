@@ -19,12 +19,12 @@ Sensor fusion system that combines monocular visual odometry from **ORB-SLAM 2**
 
 ```
 ┌──────────────────────┐     PoseWithCovarianceStamped     ┌─────────────────────────┐
-│   ORB-SLAM 2 Mono    │ ──────────────────────────────►  │                         │
+│   ORB-SLAM 2 Mono    │ ──────────────────────────────►   │                         │
 │  (monocular camera)  │   /processed_pose                 │   robot_localization    │
 └──────────────────────┘                                   │       EKF node          │──► /odometry/filtered
                                                            │                         │
 ┌──────────────────────┐     Odometry                      │                         │
-│   Bebop 2 IMU        │ ──────────────────────────────►  │                         │
+│   Bebop 2 IMU        │ ──────────────────────────────►   │                         │
 │   /bebop/odom        │                                   └─────────────────────────┘
 └──────────────────────┘
 ```
